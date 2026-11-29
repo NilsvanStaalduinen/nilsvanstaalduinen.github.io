@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Nils van Staalduinen — developer and digital maker." />
+    <title>Nils van Staalduinen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Home">NVS<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="mailto:hello@example.com">Let's talk <span>↗</span></a>
+    </nav>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> Available for select projects</p>
+          <h1 id="hero-title">Hello, I'm<br /><em>Nils.</em></h1>
+          <p class="intro">I turn ideas into thoughtful digital experiences — mixing clean code, sharp design, and a curiosity for what comes next.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work <span>↓</span></a>
+            <a class="text-link" href="#about">A bit about me <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-label="Abstract portrait artwork">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="portrait">
+            <div class="portrait-grid"></div>
+            <span class="portrait-mark">N</span>
+            <div class="portrait-caption">
+              <span>Design</span>
+              <span>×</span>
+              <span>Code</span>
+            </div>
+          </div>
+          <div class="floating-card card-top">
+            <span class="card-label">Currently</span>
+            <strong>Building</strong>
+          </div>
+          <div class="floating-card card-bottom">
+            <span class="card-label">Based in</span>
+            <strong>Worldwide</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Skills">
+        <div class="ticker-track">
+          <span>Creative development</span><b>✦</b>
+          <span>Digital design</span><b>✦</b>
+          <span>Product thinking</span><b>✦</b>
+          <span>Creative development</span><b>✦</b>
+          <span>Digital design</span><b>✦</b>
+          <span>Product thinking</span><b>✦</b>
+        </div>
+      </section>
+
+      <section id="about" class="about section">
+        <p class="section-index">01 — About</p>
+        <div class="about-content">
+          <h2>I make things that feel clear, useful, and <em>human.</em></h2>
+          <div class="about-detail">
+            <p>I'm a designer and developer focused on building distinctive products and websites. I care about the details others miss — until they notice how much better everything feels.</p>
+            <p>My approach combines strategic thinking with hands-on craft, from the first sketch to the final interaction.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="work section">
+        <div class="section-heading">
+          <p class="section-index">02 — Selected work</p>
+          <h2>Featured <em>projects</em></h2>
+        </div>
+        <div class="project-grid">
+          <article class="project project-large">
+            <div class="project-visual visual-one">
+              <div class="mock-window">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-canvas">
+                  <span>01</span>
+                  <strong>Nova</strong>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div><h3>Nova Studio</h3><p>Brand &amp; digital experience</p></div>
+              <span>2025</span>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-visual visual-two">
+              <div class="phone">
+                <div class="phone-top"></div>
+                <div class="phone-orb"></div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div><h3>Pulse</h3><p>Mobile product design</p></div>
+              <span>2025</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <p class="section-index">03 — Contact</p>
+        <div>
+          <p class="contact-kicker">Have a project in mind?</p>
+          <a class="contact-link" href="mailto:hello@example.com">Let's make it happen <span>↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Nils van Staalduinen</p>
+      <div><a href="https://github.com/NilsvanStaalduinen">GitHub ↗</a><a href="#top">Back to top ↑</a></div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
