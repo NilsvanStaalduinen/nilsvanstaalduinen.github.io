@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Publications &amp; code — Nils van Staalduinen</title>
+    <meta name="description" content="Publications and software by Nils van Staalduinen, including the MolBar molecular identifier." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f1115'/%3E%3Ccircle cx='10' cy='11' r='3' fill='%237c9cff'/%3E%3Ccircle cx='22' cy='11' r='3' fill='%23fff'/%3E%3Ccircle cx='16' cy='22' r='3' fill='%23fff'/%3E%3Cpath d='M10 11L22 11L16 22Z' fill='none' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="index.html">Nils van Staalduinen</a>
+        <nav aria-label="Main">
+          <a href="index.html">About</a>
+          <a href="work.html" aria-current="page">Publications &amp; code</a>
+          <a class="nav-cta" href="index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="wrap page-head">
+        <p class="label">Publications &amp; code</p>
+        <h1>Papers and software</h1>
+        <p class="lead">
+          Most of this comes from my PhD in the Bannwarth Lab at RWTH Aachen. It covers molecular
+          identifiers, conformer search, and quantum-chemical studies with experimental groups.
+        </p>
+      </section>
+
+      <section class="wrap section" id="molbar">
+        <p class="label">Code</p>
+        <article class="feature">
+          <div class="feature-text">
+            <h2>MolBar <span class="muted">· Molecular Barcode</span></h2>
+            <p>
+              A molecular identifier computed from 3D coordinates. Common identifiers such as SMILES
+              or InChI describe a molecule atom by atom, so they miss axial and planar chirality and
+              often fail on inorganic compounds. MolBar describes molecular fragments instead and
+              covers these cases, including atropisomers. It is used for duplicate checks
+              when registering structures in chemical databases, and as a molecular representation for
+              machine learning.
+            </p>
+            <p class="meta">Python &amp; Fortran · MIT licence · <code>pip install molbar</code></p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://gitlab.git.nrw/rwth-bannwarthlab/molbar" rel="noopener">Repository on GitLab</a>
+              <a class="btn" href="https://pypi.org/project/molbar/" rel="noopener">PyPI</a>
+              <a class="btn" href="https://doi.org/10.1039/D4DD00208C" rel="noopener">Paper</a>
+            </div>
+          </div>
+          <pre class="feature-code" aria-label="Install example"><code><span class="c"># install</span>
+$ pip install molbar
+
+<span class="c"># input: 3D coordinates,</span>
+<span class="c"># explicit hydrogens</span></code></pre>
+        </article>
+      </section>
+
+      <section class="wrap section" id="publications">
+        <p class="label">Publications</p>
+        <ol class="pubs">
+          <li>
+            <span class="pub-year">2026</span>
+            <div>
+              <a class="pub-title" href="https://doi.org/10.1002/anie.5624001" rel="noopener">One-Step Access to Ultra-Bright Macrocyclic Oligo-BODIPYs Featuring Long-Lived Cyclic Excitons</a>
+              <p class="pub-meta">L. J. Patalag, A. Patra, M. Pauls, …, N. van Staalduinen, …, D. B. Werz · <em>Angew. Chem. Int. Ed.</em> 65, e5624001</p>
+            </div>
+          </li>
+          <li>
+            <span class="pub-year">2026</span>
+            <div>
+              <a class="pub-title" href="https://doi.org/10.1021/acs.jcim.6c00688" rel="noopener">Automated Classification and Representation of sp²–sp² Atropisomers in the MolBar Identifier</a>
+              <p class="pub-meta"><strong>N. van Staalduinen</strong>, C. Bannwarth · <em>J. Chem. Inf. Model.</em> 66, 10935–10955</p>
+            </div>
+          </li>
+          <li>
+            <span class="pub-year">2025</span>
+            <div>
+              <a class="pub-title" href="https://pubs.acs.org/jctcce/article-abstract/21/3/1459/3692917/Tensor-Train-Optimization-for-Conformational" rel="noopener">Tensor Train Optimization for Conformational Sampling of Organic Molecules</a>
+              <p class="pub-meta"><em>J. Chem. Theory Comput.</em> 21, 1459</p>
+            </div>
+          </li>
+          <li>
+            <span class="pub-year">2024</span>
+            <div>
+              <a class="pub-title" href="https://doi.org/10.1039/D4DD00208C" rel="noopener">MolBar: a molecular identifier for inorganic and organic molecules with full support of stereoisomerism</a>
+              <p class="pub-meta"><strong>N. van Staalduinen</strong>, C. Bannwarth · <em>Digital Discovery</em> 3, 2298–2319</p>
+            </div>
+          </li>
+          <li>
+            <span class="pub-year">2023</span>
+            <div>
+              <a class="pub-title" href="https://doi.org/10.1021/jacs.2c11265" rel="noopener">Multifaceted View on the Mechanism of a Photochemical Deracemization Reaction</a>
+              <p class="pub-meta">R. J. Kutta, J. Großkopf, <strong>N. van Staalduinen</strong>, A. Seitz, P. Pracht, S. Breitenlechner, C. Bannwarth, P. Nuernberger, T. Bach · <em>J. Am. Chem. Soc.</em> 145, 2354–2363</p>
+            </div>
+          </li>
+          <li>
+            <span class="pub-year">2022</span>
+            <div>
+              <a class="pub-title" href="https://doi.org/10.1063/5.0090607" rel="noopener">Multi-center bonds as resonance hybrids: A real space perspective</a>
+              <p class="pub-meta">L. Reuter, <strong>N. van Staalduinen</strong>, J. Simons, J. Ludovicy, A. Lüchow · <em>J. Chem. Phys.</em> 156, 224107</p>
+            </div>
+          </li>
+          <li>
+            <span class="pub-year">2021</span>
+            <div>
+              <a class="pub-title" href="https://doi.org/10.1002/cmtd.202000056" rel="noopener">The Guerbet Reaction Network – a Ball-in-a-Maze-Game or: Why Ru-MACHO-BH is Poor in Coupling two Ethanol to n-Butanol</a>
+              <p class="pub-meta">A. Ohligschläger, <strong>N. van Staalduinen</strong>, C. Cormann, J. Mühlhans, J. Wurm, et al. · <em>Chemistry–Methods</em></p>
+            </div>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="wrap footer">
+      <span>© 2026 Nils van Staalduinen</span>
+      <span><a href="index.html">About</a> · <a href="index.html#contact">Contact</a></span>
+    </footer>
+  </body>
+</html>

@@ -3,130 +3,198 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Nils van Staalduinen — developer and digital maker." />
-    <title>Nils van Staalduinen</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <title>Nils van Staalduinen — Cheminformatics &amp; R&amp;D data</title>
+    <meta name="description" content="Nils van Staalduinen: cheminformatics, computational chemistry and R&amp;D data governance. Machine learning for molecules and formulations, and the data foundation it needs." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f1115'/%3E%3Ccircle cx='10' cy='11' r='3' fill='%237c9cff'/%3E%3Ccircle cx='22' cy='11' r='3' fill='%23fff'/%3E%3Ccircle cx='16' cy='22' r='3' fill='%23fff'/%3E%3Cpath d='M10 11L22 11L16 22Z' fill='none' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <nav class="nav" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="Home">NVS<span>.</span></a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#work">Work</a>
-        <a href="#contact">Contact</a>
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="index.html">Nils van Staalduinen</a>
+        <nav aria-label="Main">
+          <a href="index.html" aria-current="page">About</a>
+          <a href="work.html">Publications &amp; code</a>
+          <a class="nav-cta" href="#contact">Contact</a>
+        </nav>
       </div>
-      <a class="nav-cta" href="mailto:hello@example.com">Let's talk <span>↗</span></a>
-    </nav>
+    </header>
 
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy reveal">
-          <p class="eyebrow"><span class="status-dot"></span> Available for select projects</p>
-          <h1 id="hero-title">Hello, I'm<br /><em>Nils.</em></h1>
-          <p class="intro">I turn ideas into thoughtful digital experiences — mixing clean code, sharp design, and a curiosity for what comes next.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore my work <span>↓</span></a>
-            <a class="text-link" href="#about">A bit about me <span>↗</span></a>
+    <main>
+      <section class="hero wrap">
+        <div class="hero-text">
+          <p class="label">Cheminformatics · Computational chemistry · R&amp;D data</p>
+          <h1>I shape the data foundation of chemical R&amp;D, and the models that stand on it.</h1>
+          <p class="lead">
+            I'm a chemist who works with data. I decide where an R&amp;D organization should take its
+            data, and I still build much of it myself. Data governance comes first: master data, clear
+            ownership and stewardship, FAIR principles. Digital lab platforms, a chemical knowledge graph
+            and models such as graph neural networks and 3D geometric models stand on that foundation.
+            The goal: fewer dead-end experiments, faster time to market and better products.
+            I do this at BYK now, after a PhD at RWTH Aachen and work at BASF.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#contact">Get in touch</a>
+            <a class="btn" href="work.html">Publications &amp; code →</a>
           </div>
         </div>
 
-        <div class="hero-art reveal" aria-label="Abstract portrait artwork">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="portrait">
-            <div class="portrait-grid"></div>
-            <span class="portrait-mark">N</span>
-            <div class="portrait-caption">
-              <span>Design</span>
-              <span>×</span>
-              <span>Code</span>
-            </div>
-          </div>
-          <div class="floating-card card-top">
-            <span class="card-label">Currently</span>
-            <strong>Building</strong>
-          </div>
-          <div class="floating-card card-bottom">
-            <span class="card-label">Based in</span>
-            <strong>Worldwide</strong>
-          </div>
-        </div>
+        <figure class="stack" role="img" aria-label="Diagram: data governance (master data, ownership and stewardship, FAIR) is the foundation. Digital lab platforms connected in a knowledge graph, and ML models, stand on it. Together they lead to fewer dead-end experiments, faster time to market and better products.">
+          <svg viewBox="0 0 360 366" aria-hidden="true">
+            <defs>
+              <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0 0 L10 5 L0 10 z" class="arrowhead" />
+              </marker>
+            </defs>
+
+            <!-- outcomes -->
+            <text class="g" x="2" y="11">OUTCOMES</text>
+            <rect class="box outline" x="0.5" y="20" width="111" height="48" rx="10" />
+            <text class="s" x="56" y="40">Fewer dead-end</text>
+            <text class="s" x="56" y="56">experiments</text>
+            <rect class="box outline" x="124" y="20" width="112" height="48" rx="10" />
+            <text class="s" x="180" y="40">Faster time</text>
+            <text class="s" x="180" y="56">to market</text>
+            <rect class="box outline" x="248" y="20" width="111.5" height="48" rx="10" />
+            <text class="s" x="304" y="48">Better products</text>
+
+            <line class="flow" x1="88" y1="90" x2="88" y2="73" marker-end="url(#arrow)" />
+            <line class="flow" x1="272" y1="90" x2="272" y2="73" marker-end="url(#arrow)" />
+
+            <!-- pillars -->
+            <rect class="box" x="0.5" y="92" width="171" height="152" rx="10" />
+            <text class="t" x="86" y="116">Digital lab &amp;</text>
+            <text class="t" x="86" y="133">knowledge graph</text>
+            <line class="rule" x1="14" y1="146" x2="158" y2="146" />
+            <text class="i" x="86" y="168">ELN · LIMS · instrument data</text>
+            <text class="i" x="86" y="188">one graph linking</text>
+            <text class="i" x="86" y="208">molecules, formulations,</text>
+            <text class="i" x="86" y="228">experiments, properties</text>
+
+            <rect class="box" x="188" y="92" width="171.5" height="152" rx="10" />
+            <text class="t" x="274" y="116">ML &amp; AI</text>
+            <text class="t" x="274" y="133">models</text>
+            <line class="rule" x1="202" y1="146" x2="346" y2="146" />
+            <text class="i" x="274" y="168">graph neural networks</text>
+            <text class="i" x="274" y="188">3D geometric models</text>
+            <text class="i" x="274" y="208">physics-informed ML</text>
+            <text class="i" x="274" y="228">low-rank &amp; tensor methods</text>
+
+            <line class="flow" x1="88" y1="262" x2="88" y2="248" marker-end="url(#arrow)" />
+            <line class="flow" x1="272" y1="262" x2="272" y2="248" marker-end="url(#arrow)" />
+
+            <!-- foundation -->
+            <rect class="box base" x="0.5" y="264" width="359" height="100" rx="12" />
+            <text class="t inv" x="180" y="288">Data governance</text>
+            <rect class="chip" x="12" y="302" width="104" height="48" rx="8" />
+            <text class="i inv" x="64" y="330">Master data</text>
+            <rect class="chip" x="128" y="302" width="104" height="48" rx="8" />
+            <text class="i inv" x="180" y="322">Ownership &amp;</text>
+            <text class="i inv" x="180" y="338">stewardship</text>
+            <rect class="chip" x="244" y="302" width="104" height="48" rx="8" />
+            <text class="i inv" x="296" y="330">FAIR principles</text>
+          </svg>
+          <figcaption>Governance is the foundation. Everything above stands on it.</figcaption>
+        </figure>
       </section>
 
-      <section class="ticker" aria-label="Skills">
-        <div class="ticker-track">
-          <span>Creative development</span><b>✦</b>
-          <span>Digital design</span><b>✦</b>
-          <span>Product thinking</span><b>✦</b>
-          <span>Creative development</span><b>✦</b>
-          <span>Digital design</span><b>✦</b>
-          <span>Product thinking</span><b>✦</b>
-        </div>
-      </section>
-
-      <section id="about" class="about section">
-        <p class="section-index">01 — About</p>
-        <div class="about-content">
-          <h2>I make things that feel clear, useful, and <em>human.</em></h2>
-          <div class="about-detail">
-            <p>I'm a designer and developer focused on building distinctive products and websites. I care about the details others miss — until they notice how much better everything feels.</p>
-            <p>My approach combines strategic thinking with hands-on craft, from the first sketch to the final interaction.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="work" class="work section">
-        <div class="section-heading">
-          <p class="section-index">02 — Selected work</p>
-          <h2>Featured <em>projects</em></h2>
-        </div>
-        <div class="project-grid">
-          <article class="project project-large">
-            <div class="project-visual visual-one">
-              <div class="mock-window">
-                <div class="mock-bar"><i></i><i></i><i></i></div>
-                <div class="mock-canvas">
-                  <span>01</span>
-                  <strong>Nova</strong>
-                </div>
-              </div>
-            </div>
-            <div class="project-meta">
-              <div><h3>Nova Studio</h3><p>Brand &amp; digital experience</p></div>
-              <span>2025</span>
-            </div>
+      <section class="wrap section" id="focus">
+        <p class="label">What I work on</p>
+        <div class="cards">
+          <article class="card">
+            <span class="card-num">01</span>
+            <h2>ML &amp; AI models for chemistry</h2>
+            <p>
+              Graph neural networks and 3D, geometry-aware models for molecular properties,
+              physics-informed models, and low-rank and tensor methods that fill gaps in sparse data,
+              which is common in R&amp;D because most combinations were never measured. Bayesian
+              optimization helps decide which experiment to run next.
+            </p>
           </article>
-          <article class="project">
-            <div class="project-visual visual-two">
-              <div class="phone">
-                <div class="phone-top"></div>
-                <div class="phone-orb"></div>
-              </div>
-            </div>
-            <div class="project-meta">
-              <div><h3>Pulse</h3><p>Mobile product design</p></div>
-              <span>2025</span>
-            </div>
+          <article class="card">
+            <span class="card-num">02</span>
+            <h2>Cheminformatics</h2>
+            <p>
+              Molecular representations and identifiers, structure registration and duplicate checks
+              in chemical databases. I develop <a href="work.html#molbar">MolBar</a>, an open-source
+              identifier that also handles the hard cases of stereochemistry.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-num">03</span>
+            <h2>R&amp;D data governance</h2>
+            <p>
+              Every model depends on its data. I work on clear owners and responsibilities, chemical
+              master data, FAIR principles and digital lab platforms, and on connecting them in a
+              knowledge graph, so that R&amp;D data can be found, trusted and reused.
+            </p>
           </article>
         </div>
       </section>
 
-      <section id="contact" class="contact section">
-        <p class="section-index">03 — Contact</p>
+      <section class="wrap section" id="path">
+        <p class="label">Where I've worked</p>
+        <ol class="timeline">
+          <li>
+            <div class="tl-when">2026 — now</div>
+            <div class="tl-body">
+              <h3>BYK <span class="muted">· Wesel</span></h3>
+              <p class="tl-role">Manager R&amp;D Data Governance and Digital Platforms</p>
+              <p>
+                Leading applied cheminformatics: predictive models for formulation and additive design.
+                Building the R&amp;D data governance and master data management those models rely on,
+                and moving the digital lab platforms forward.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div class="tl-when">2023 — 2025</div>
+            <div class="tl-body">
+              <h3>BASF</h3>
+              <p class="tl-role">Senior Specialist Digitalization </p>
+              <p>
+                Cheminformatics in R&amp;D IT and BASF Digital Laboratories: software that
+                registers chemical structures, searches them in R&amp;D databases and converts
+                them between formats.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div class="tl-when">2022 — 2026</div>
+            <div class="tl-body">
+              <h3>PhD, RWTH Aachen University <span class="muted">· Bannwarth Lab</span></h3>
+              <p class="tl-role">Dr. rer. nat., cheminformatics &amp; theoretical chemistry · summa cum laude</p>
+              <p>
+                Developed MolBar, a molecular identifier and ML representation. Built graph neural
+                networks, 3D models and physics-based models for molecular properties, numerical methods for
+                conformer search, and ran large quantum-chemistry and ML workloads on HPC clusters.
+              </p>
+            </div>
+          </li>
+        </ol>
+        <p class="footnote">Before that: M.Sc. in Chemistry at RWTH Aachen (2022, with distinction).</p>
+      </section>
+
+      <section class="wrap section contact" id="contact">
         <div>
-          <p class="contact-kicker">Have a project in mind?</p>
-          <a class="contact-link" href="mailto:hello@example.com">Let's make it happen <span>↗</span></a>
+          <p class="label">Contact</p>
+          <h2>Working on something similar?</h2>
+          <p class="lead">
+            I'm glad to hear from you about cheminformatics, computational chemistry, or R&amp;D data governance, data management
+            and digital R&amp;D, whether it's a project, an idea, or a chance to compare notes.
+          </p>
         </div>
+        <ul class="contact-links">
+          <li><a href="mailto:nils@van-staalduinen.de"><span>Email</span><span class="muted">nilsvanstaalduinen@gmail.com</span></a></li>
+          <li><a href="https://www.linkedin.com/in/nils-van-staalduinen/" rel="noopener"><span>LinkedIn</span><span class="muted">nils-van-staalduinen</span></a></li>
+          <li><a href="https://gitlab.git.nrw/rwth-bannwarthlab/molbar" rel="noopener"><span>GitLab</span><span class="muted">MolBar</span></a></li>
+        </ul>
       </section>
     </main>
 
-    <footer>
-      <p>© <span id="year"></span> Nils van Staalduinen</p>
-      <div><a href="https://github.com/NilsvanStaalduinen">GitHub ↗</a><a href="#top">Back to top ↑</a></div>
+    <footer class="wrap footer">
+      <span>© 2026 Nils van Staalduinen</span>
+      <span><a href="index.html">About</a> · <a href="work.html">Publications &amp; code</a></span>
     </footer>
-    <script src="script.js"></script>
   </body>
 </html>
